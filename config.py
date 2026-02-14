@@ -10,7 +10,7 @@ CARD_ZONE_ROI = {
 }
 
 # --- ПАРАМЕТРЫ НЕЙРОСЕТИ ---
-YOLO_MODEL_PATH = "runs/detect/aegis_v4_finetuned/weights/best.pt" 
+YOLO_MODEL_PATH = "best.pt" 
 CONFIDENCE_THRESHOLD = 0.18 # ОПТИМАЛЬНЫЙ ПОРОГ (чуть ниже 0.21)
 STABILITY_FRAMES = 1        # Фильтр стабильности пока выключен
 FORCE_GPU = True
